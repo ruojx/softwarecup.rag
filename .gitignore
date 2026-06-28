@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+
+# Local environments
+.venv/
+.venv-mac/
+env/
+venv/
+
+# Runtime vector/database data
+chroma_store/
+*.sqlite3
+*.db
+
+# Local secrets
+.env
+.env.*
+
+# Local model weights and generated files for the standalone AI Flask service
+ai_model_flask/Qwen*/
+ai_model_flask/*Instruct*/
+ai_model_flask/static/
+ai_model_flask/fonts/
